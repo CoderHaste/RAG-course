@@ -18,7 +18,6 @@ Avoid unnecessary jargon.
 When possible, give short practical examples.
 """
 
-# list = ["",""], tuple = ("",""), set{"",""}, dic = [{"name": , key:value },{}]
 if "messages" not in st.session_state:
     st.session_state.messages = [
         {
