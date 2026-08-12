@@ -5,7 +5,6 @@ from openai import OpenAI
 
 load_dotenv()
 
-
 def ask_ai(messages):
     """
     Sends messages to the selected LLM provider.
@@ -25,7 +24,6 @@ def ask_ai(messages):
 
     return ask_ollama(messages)
 
-
 def ask_ollama(messages):
     url = os.getenv("OLLAMA_URL", "http://localhost:11434/api/chat")
     model = os.getenv("OLLAMA_MODEL", "llama3.2:3b")
@@ -41,7 +39,6 @@ def ask_ollama(messages):
 
     data = response.json()
     return data["message"]["content"]
-
 
 def ask_openai(messages):
     client = OpenAI()
