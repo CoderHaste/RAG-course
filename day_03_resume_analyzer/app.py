@@ -158,7 +158,7 @@ with col2:
             label_visibility="collapsed",
         )
 
-# Extract resume text
+# Extracts resume text
 resume_text = ""
 
 if uploaded_file is not None:
